@@ -1,20 +1,20 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "(Scoop bucket by arch3rpro) - A next-generation crawling and spidering framework",
     "homepage": "https://github.com/projectdiscovery/katana",
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_windows_386.zip",
-            "hash": "8de8420d3e7dde21e30e909b734111f92fd74b41133eb949f7a21b27ca0f2207"
+            "url": "https://github.com/projectdiscovery/katana/releases/download/v1.9.0/katana_1.9.0_windows_386.zip",
+            "hash": "fe4aa62c3cf759d5bf65fd9f90350a3c84869df682ef934119473ea0af65fde3"
         },
         "64bit": {
-            "url": "https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_windows_amd64.zip",
-            "hash": "8013253e3092e08524527a5c3f7ebd70747acc4bb51414858f8e6dffeb17f907"
+            "url": "https://github.com/projectdiscovery/katana/releases/download/v1.9.0/katana_1.9.0_windows_amd64.zip",
+            "hash": "9e74ba15955c6dcff1548d027f0b2bbad9addffba2c6817cc2a237754d6e62bd"
         },
         "arm64": {
-            "url": "https://github.com/projectdiscovery/katana/releases/download/v1.8.0/katana_1.8.0_windows_arm64.zip",
-            "hash": "4b7c2e5759c8ea1a72081d75930e1ef24853a933c1d35e114ef6787bfc8ae058"
+            "url": "https://github.com/projectdiscovery/katana/releases/download/v1.9.0/katana_1.9.0_windows_arm64.zip",
+            "hash": "dc6296561cf8e417c6b15a45103e528815c256cf210d5d0be892e86dbe2c4e26"
         }
     },
     "bin": "katana.exe",
