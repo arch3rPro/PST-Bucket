@@ -1,12 +1,12 @@
 {
-    "version": "2.1.351",
+    "version": "2.1.352",
     "description": "(Scoop bucket by arch3rpro) An agentic coding tool that lives in your terminal",
     "homepage": "https://claude.com/product/claude-code",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.351/win32-x64/claude.exe",
-            "hash": "75202132ee12f652d018d711092243bbfce75c36b450b3d705ade897f6196f5a"
+            "url": "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.352/win32-x64/claude.exe",
+            "hash": "4302cbd6697cfa9e0d91c268092968c0b1b0b4e4a3865000d87e0d8c8381a7e7"
         }
     },
     "env_set": {
