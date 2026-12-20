@@ -1,11 +1,11 @@
 {
-    "version": "4.1",
+    "version": "4.2",
     "description": "Automated All-in-One OS Command Injection Exploitation Tool.(Scoop bucket by arch3rpro)",
     "homepage": "https://github.com/commixproject/commix",
     "license": "GNU",
     "suggest": "python2.7|3.X",
-    "url": "https://github.com/commixproject/commix/archive/refs/tags/v4.1.zip",
-    "hash": "4b8cc36bf1d773378ebd1c1d1294e13056071c1007764398868c6af4061e3f7f",
+    "url": "https://github.com/commixproject/commix/archive/refs/tags/v4.2.zip",
+    "hash": "d58df8b253883d977f3cb6a99ae2ef7b5ec857e692c7a0ebc13ceecacf21765c",
     "pre_install": [
         "Set-Content \"$dir\\commix.bat\" '@pushd %~dp0",
         "python3 \"commix.py\" %*",
