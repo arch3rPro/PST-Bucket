@@ -1,10 +1,10 @@
 {
-    "version": "2.6.4",
+    "version": "2.7.2",
     "description": "A simple, decentralized mesh VPN with WireGuard support.GUI Version（scoop bucket by arch3rpro)",
     "homepage": "https://easytier.top/",
     "license": "Apache-2.0",
-    "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.6.4/easytier-gui_2.6.4_x64-setup.exe#/dl.7z",
-    "hash": "0f92d378658fe5b5b150f6dbd06c0069b7e9c10e2dc127bcac6149f5185b5678",
+    "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_x64-setup.exe#/dl.7z",
+    "hash": "6143311c41bf0ef3b7e455db729637781e876eb532ac02cf01a3f346f3c573b6",
     "bin": "easytier-gui.exe",
     "checkver": {
         "github": "https://github.com/EasyTier/EasyTier"
