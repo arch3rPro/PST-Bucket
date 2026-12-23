@@ -1,11 +1,11 @@
 {
-    "version": "2026-12-17T16.23.50",
+    "version": "2026-12-22T19.00.04",
     "description": "(Scoop bucket by arch3rpro) BBOT - The recursive internet scanner for hackers. 🧡",
     "homepage": "https://github.com/blacklanternsecurity/bbot",
     "license": "GPL-3.0",
     "suggest": "Python3 pipx",
     "url": "https://github.com/blacklanternsecurity/bbot/archive/refs/heads/stable.zip",
-    "hash": "59481fc7386917ea0e97d83876b8ebd412b43163503ac054d3eee48c28bd96f4",
+    "hash": "55b12e3a6edf9593ec90abe460141ac70d12079d325ad8c29eec7950d325af29",
     "extract_dir": "bbot-stable",
     "post_install": "pipx install bbot",
     "checkver": {
