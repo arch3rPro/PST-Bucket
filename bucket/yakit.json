@@ -1,13 +1,13 @@
 {
-    "version": "1.4.9-1219",
+    "version": "1.4.10-1225",
     "description": "(Scoop bucket by arch3rpro) yakit - 交互式应用安全测试平台-Cyber Security ALL-IN-ONE Platform",
     "homepage": "https://github.com/yaklang/yakit",
     "notes": "安装成功后需手动启动并初始化本地引擎^-^",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://yaklang.oss-cn-beijing.aliyuncs.com/yak/1.4.9-1219/Yakit-1.4.9-1219-windows-amd64.exe#/dl.7z",
-            "hash": "9442522868dde3d0f1fc0bb28c0572e6eb3ab8f4a5f6c8dfb927a97534f0297f",
+            "url": "https://yaklang.oss-cn-beijing.aliyuncs.com/yak/1.4.10-1225/Yakit-1.4.10-1225-windows-amd64.exe#/dl.7z",
+            "hash": "98e3dc6ef10cb750c9cdab34ee2a8e1bedb7908eff87d04ed99054f8ae9d483c",
             "extract_dir": "$PLUGINSDIR"
         }
     },
