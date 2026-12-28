@@ -1,12 +1,12 @@
 {
-    "version": "2026-12-27",
+    "version": "2026-12-28",
     "description": "SearchSploit 是一个用于搜索 Exploit-DB 漏洞数据库的命令行工具，允许本地搜索离线 Exploit 数据库. (Scoop bucket by arch3rpro)",
     "homepage": "https://gitlab.com/exploit-database/exploitdb",
     "notes": "searchsploit运行脚本由arch3rPro独家提供，安装前请确保Git被正确安装",
     "license": "GNU",
     "suggest": "Git Bash",
-    "url": "https://gitlab.com/exploit-database/exploitdb/-/archive/2026-12-27/exploitdb-2026-12-27.zip",
-    "hash": "eb18014b498be7fcdf56b79ebd995296b9eb4bcb43bb9fbb4cec96cdb7a8041d",
+    "url": "https://gitlab.com/exploit-database/exploitdb/-/archive/2026-12-28/exploitdb-2026-12-28.zip",
+    "hash": "503e851fe415186cb53681475a3671b2657e71e4a04fb355f056fb09d558cf8c",
     "pre_install": [
         "Set-Content \"$dir\\searchsploit.bat\" '@echo off",
         "@pushd %~dp0",
